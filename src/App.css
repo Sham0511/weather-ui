@@ -1,0 +1,23 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  /* Reset any Vite defaults */
+  display: block; 
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  /* Forces the root to span the full width of the screen */
+  display: block; 
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
